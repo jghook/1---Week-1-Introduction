@@ -1,0 +1,1 @@
+The main goal of this week's assignment is to learn some rudiments of Scala and WebLab.

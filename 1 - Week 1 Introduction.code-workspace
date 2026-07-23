@@ -1,0 +1,36 @@
+{
+	"folders": [
+		{
+			"path": "1---solving_assignments"
+		},
+		{
+			"path": "2---program_output"
+		},
+		{
+			"path": "3---what_s_your_test_called"
+		},
+		{
+			"path": "4---simple_expressions"
+		},
+		{
+			"path": "5---writing_simple_tests"
+		},
+		{
+			"path": "6---function_declarations"
+		},
+		{
+			"path": "7---enums_and_pattern_matching"
+		},
+		{
+			"path": "8---the__tostring_method"
+		},
+		{
+			"path": "9---lists"
+		}
+	],
+	"settings": {
+		"files.watcherExclude": {
+			"**/target/**": true
+		}
+	}
+}
